@@ -1,0 +1,1441 @@
+Date,Category,Amount,Note
+2025-01-19,Bills,197,Payment for bills
+2025-01-31,Travel,2704,Payment for travel
+2025-01-20,Merchants,1845,Payment for merchants
+2025-01-18,Online Shopping,669,Payment for online shopping
+2025-01-02,Bills,2801,Payment for bills
+2025-01-16,Entertainment,2902,Payment for entertainment
+2025-01-03,Medicine,2422,Payment for medicine
+2025-01-22,Online Shopping,1064,Payment for online shopping
+2025-01-04,EMIs,4029,Payment for emis
+2025-01-01,Online Shopping,2260,Payment for online shopping
+2025-01-16,Entertainment,4120,Payment for entertainment
+2025-01-20,Travel,4211,Payment for travel
+2025-01-27,Medicine,1271,Payment for medicine
+2025-01-22,Merchants,1114,Payment for merchants
+2025-01-11,Medicine,2023,Payment for medicine
+2025-01-27,Bills,560,Payment for bills
+2025-01-06,Merchants,3128,Payment for merchants
+2025-01-17,Medicine,4087,Payment for medicine
+2025-01-27,Medicine,1070,Payment for medicine
+2025-01-29,Bills,2714,Payment for bills
+2025-01-05,Travel,3119,Payment for travel
+2025-01-04,EMIs,4169,Payment for emis
+2025-01-14,Travel,854,Payment for travel
+2025-01-16,EMIs,2436,Payment for emis
+2025-01-17,Bills,2497,Payment for bills
+2025-01-04,Bills,1954,Payment for bills
+2025-01-29,Entertainment,2548,Payment for entertainment
+2025-01-15,Medicine,1293,Payment for medicine
+2025-01-02,EMIs,2367,Payment for emis
+2025-01-10,Bills,676,Payment for bills
+2025-01-08,Bills,3075,Payment for bills
+2025-01-21,Medicine,3230,Payment for medicine
+2025-01-25,EMIs,1878,Payment for emis
+2025-01-06,EMIs,1936,Payment for emis
+2025-01-11,Bills,2212,Payment for bills
+2025-01-08,Travel,2298,Payment for travel
+2025-01-31,Medicine,586,Payment for medicine
+2025-01-10,EMIs,2713,Payment for emis
+2025-01-15,Online Shopping,3721,Payment for online shopping
+2025-01-22,Medicine,3296,Payment for medicine
+2025-01-04,Travel,2807,Payment for travel
+2025-01-24,EMIs,4475,Payment for emis
+2025-01-01,Entertainment,2211,Payment for entertainment
+2025-01-08,Medicine,3802,Payment for medicine
+2025-01-24,Bills,775,Payment for bills
+2025-01-13,Entertainment,3598,Payment for entertainment
+2025-01-13,Online Shopping,4981,Payment for online shopping
+2025-01-18,Travel,1028,Payment for travel
+2025-01-22,EMIs,2522,Payment for emis
+2025-01-05,Online Shopping,679,Payment for online shopping
+2025-01-23,Entertainment,464,Payment for entertainment
+2025-01-18,Travel,4527,Payment for travel
+2025-01-03,Bills,4325,Payment for bills
+2025-01-14,Bills,2052,Payment for bills
+2025-01-10,Medicine,1351,Payment for medicine
+2025-01-08,Merchants,942,Payment for merchants
+2025-01-26,Online Shopping,4442,Payment for online shopping
+2025-01-30,Merchants,2094,Payment for merchants
+2025-01-18,Online Shopping,2562,Payment for online shopping
+2025-01-28,EMIs,3566,Payment for emis
+2025-01-04,Online Shopping,4360,Payment for online shopping
+2025-01-20,Bills,2019,Payment for bills
+2025-01-22,Bills,4203,Payment for bills
+2025-01-16,Entertainment,4850,Payment for entertainment
+2025-01-16,Medicine,2016,Payment for medicine
+2025-01-23,Entertainment,4775,Payment for entertainment
+2025-01-07,Entertainment,2577,Payment for entertainment
+2025-01-21,Bills,4891,Payment for bills
+2025-01-04,Medicine,3990,Payment for medicine
+2025-01-08,Medicine,3799,Payment for medicine
+2025-01-13,EMIs,4324,Payment for emis
+2025-01-14,Merchants,2718,Payment for merchants
+2025-01-25,Medicine,1068,Payment for medicine
+2025-01-20,Bills,3813,Payment for bills
+2025-01-04,Travel,4322,Payment for travel
+2025-01-19,Travel,2074,Payment for travel
+2025-01-26,Travel,4958,Payment for travel
+2025-01-28,Online Shopping,1705,Payment for online shopping
+2025-01-09,Medicine,4192,Payment for medicine
+2025-01-22,Travel,3593,Payment for travel
+2025-01-01,Entertainment,4710,Payment for entertainment
+2025-01-15,Entertainment,3544,Payment for entertainment
+2025-01-28,Merchants,324,Payment for merchants
+2025-01-31,Medicine,2973,Payment for medicine
+2025-01-26,EMIs,1582,Payment for emis
+2025-01-16,Medicine,4367,Payment for medicine
+2025-01-28,Online Shopping,4321,Payment for online shopping
+2025-01-15,Travel,2608,Payment for travel
+2025-01-22,Medicine,952,Payment for medicine
+2025-01-17,Entertainment,4609,Payment for entertainment
+2025-01-08,Medicine,4586,Payment for medicine
+2025-01-17,Merchants,1564,Payment for merchants
+2025-01-08,Online Shopping,981,Payment for online shopping
+2025-01-25,Online Shopping,854,Payment for online shopping
+2025-01-24,Merchants,1367,Payment for merchants
+2025-01-26,Bills,3895,Payment for bills
+2025-01-20,Merchants,2371,Payment for merchants
+2025-01-28,Merchants,4719,Payment for merchants
+2025-01-01,Online Shopping,4308,Payment for online shopping
+2025-01-22,Online Shopping,2989,Payment for online shopping
+2025-01-31,Online Shopping,2178,Payment for online shopping
+2025-01-12,Online Shopping,1485,Payment for online shopping
+2025-01-16,Online Shopping,4913,Payment for online shopping
+2025-01-27,Travel,3741,Payment for travel
+2025-01-23,Online Shopping,4591,Payment for online shopping
+2025-01-20,Online Shopping,2701,Payment for online shopping
+2025-01-27,Travel,1468,Payment for travel
+2025-01-22,Travel,4983,Payment for travel
+2025-01-10,Travel,683,Payment for travel
+2025-01-30,Medicine,3174,Payment for medicine
+2025-01-07,Medicine,3667,Payment for medicine
+2025-01-25,Medicine,3277,Payment for medicine
+2025-01-15,Entertainment,3708,Payment for entertainment
+2025-01-30,Online Shopping,1320,Payment for online shopping
+2025-01-16,Medicine,3775,Payment for medicine
+2025-01-16,Bills,3102,Payment for bills
+2025-01-14,Merchants,4443,Payment for merchants
+2025-01-11,Entertainment,3846,Payment for entertainment
+2025-01-19,Merchants,2094,Payment for merchants
+2025-01-27,Online Shopping,4386,Payment for online shopping
+2025-02-06,Travel,4215,Payment for travel
+2025-02-17,Medicine,184,Payment for medicine
+2025-02-18,Merchants,4834,Payment for merchants
+2025-02-20,Travel,1774,Payment for travel
+2025-02-04,Medicine,127,Payment for medicine
+2025-02-01,EMIs,2764,Payment for emis
+2025-02-28,Medicine,3645,Payment for medicine
+2025-02-24,Bills,773,Payment for bills
+2025-02-25,Entertainment,858,Payment for entertainment
+2025-02-16,Bills,3279,Payment for bills
+2025-02-03,Online Shopping,4064,Payment for online shopping
+2025-02-23,Medicine,1894,Payment for medicine
+2025-02-18,Merchants,4278,Payment for merchants
+2025-02-16,Online Shopping,3758,Payment for online shopping
+2025-02-13,Entertainment,488,Payment for entertainment
+2025-02-10,Travel,3175,Payment for travel
+2025-02-24,EMIs,1478,Payment for emis
+2025-02-23,Entertainment,2262,Payment for entertainment
+2025-02-20,Entertainment,1940,Payment for entertainment
+2025-02-14,Online Shopping,3948,Payment for online shopping
+2025-02-26,Medicine,3395,Payment for medicine
+2025-02-17,Entertainment,949,Payment for entertainment
+2025-02-28,Travel,2199,Payment for travel
+2025-02-15,Bills,3998,Payment for bills
+2025-02-22,Entertainment,4443,Payment for entertainment
+2025-02-12,Merchants,3788,Payment for merchants
+2025-02-22,Entertainment,511,Payment for entertainment
+2025-02-05,Entertainment,3206,Payment for entertainment
+2025-02-15,Merchants,2077,Payment for merchants
+2025-02-24,Travel,2116,Payment for travel
+2025-02-24,Medicine,1244,Payment for medicine
+2025-02-04,Online Shopping,578,Payment for online shopping
+2025-02-26,EMIs,3042,Payment for emis
+2025-02-10,Medicine,4834,Payment for medicine
+2025-02-14,EMIs,2740,Payment for emis
+2025-02-04,EMIs,3529,Payment for emis
+2025-02-26,Bills,3048,Payment for bills
+2025-02-28,Travel,988,Payment for travel
+2025-02-08,Merchants,2705,Payment for merchants
+2025-02-01,Merchants,381,Payment for merchants
+2025-02-05,Merchants,3766,Payment for merchants
+2025-02-08,Medicine,2662,Payment for medicine
+2025-02-19,EMIs,4824,Payment for emis
+2025-02-24,Entertainment,2111,Payment for entertainment
+2025-02-22,Online Shopping,1539,Payment for online shopping
+2025-02-12,Travel,3272,Payment for travel
+2025-02-10,Medicine,698,Payment for medicine
+2025-02-06,Travel,548,Payment for travel
+2025-02-04,Merchants,2849,Payment for merchants
+2025-02-26,Travel,1997,Payment for travel
+2025-02-26,EMIs,4708,Payment for emis
+2025-02-20,Entertainment,2911,Payment for entertainment
+2025-02-02,EMIs,2391,Payment for emis
+2025-02-27,Bills,2476,Payment for bills
+2025-02-09,Online Shopping,4824,Payment for online shopping
+2025-02-22,Online Shopping,2013,Payment for online shopping
+2025-02-10,Entertainment,747,Payment for entertainment
+2025-02-22,Medicine,4271,Payment for medicine
+2025-02-26,EMIs,4712,Payment for emis
+2025-02-02,Online Shopping,1574,Payment for online shopping
+2025-02-21,EMIs,4542,Payment for emis
+2025-02-25,Bills,2427,Payment for bills
+2025-02-10,Merchants,1634,Payment for merchants
+2025-02-17,Bills,2492,Payment for bills
+2025-02-07,Medicine,4920,Payment for medicine
+2025-02-01,Entertainment,3130,Payment for entertainment
+2025-02-07,Medicine,2109,Payment for medicine
+2025-02-13,Medicine,3005,Payment for medicine
+2025-02-16,Travel,669,Payment for travel
+2025-02-24,EMIs,3145,Payment for emis
+2025-02-04,Merchants,3719,Payment for merchants
+2025-02-16,Online Shopping,4963,Payment for online shopping
+2025-02-14,Bills,2174,Payment for bills
+2025-02-13,Merchants,932,Payment for merchants
+2025-02-09,EMIs,1247,Payment for emis
+2025-02-27,Entertainment,3357,Payment for entertainment
+2025-02-26,Bills,1087,Payment for bills
+2025-02-06,Travel,144,Payment for travel
+2025-02-11,Online Shopping,1457,Payment for online shopping
+2025-02-11,Merchants,4151,Payment for merchants
+2025-02-06,Merchants,2031,Payment for merchants
+2025-02-03,Travel,3656,Payment for travel
+2025-02-20,EMIs,2890,Payment for emis
+2025-02-19,Merchants,3734,Payment for merchants
+2025-02-13,Online Shopping,2349,Payment for online shopping
+2025-02-04,Bills,1467,Payment for bills
+2025-02-06,Online Shopping,1352,Payment for online shopping
+2025-02-18,Online Shopping,3134,Payment for online shopping
+2025-02-21,EMIs,3831,Payment for emis
+2025-02-01,Online Shopping,1148,Payment for online shopping
+2025-02-06,Entertainment,2568,Payment for entertainment
+2025-02-12,EMIs,2644,Payment for emis
+2025-02-12,Entertainment,3811,Payment for entertainment
+2025-02-18,Online Shopping,443,Payment for online shopping
+2025-02-18,Online Shopping,4407,Payment for online shopping
+2025-02-28,Entertainment,777,Payment for entertainment
+2025-02-15,Merchants,4573,Payment for merchants
+2025-02-10,Merchants,2665,Payment for merchants
+2025-02-11,Medicine,1175,Payment for medicine
+2025-02-17,Entertainment,4982,Payment for entertainment
+2025-02-21,Travel,3081,Payment for travel
+2025-02-01,Online Shopping,2825,Payment for online shopping
+2025-02-12,Medicine,289,Payment for medicine
+2025-02-10,Online Shopping,1984,Payment for online shopping
+2025-02-10,Travel,837,Payment for travel
+2025-02-01,Entertainment,2367,Payment for entertainment
+2025-02-24,Medicine,4045,Payment for medicine
+2025-02-06,Travel,4677,Payment for travel
+2025-02-13,Bills,1934,Payment for bills
+2025-02-21,Entertainment,810,Payment for entertainment
+2025-02-20,Merchants,1070,Payment for merchants
+2025-02-07,Entertainment,4509,Payment for entertainment
+2025-02-07,Bills,3273,Payment for bills
+2025-02-16,EMIs,3759,Payment for emis
+2025-02-18,Online Shopping,848,Payment for online shopping
+2025-02-07,Bills,183,Payment for bills
+2025-02-09,Entertainment,4055,Payment for entertainment
+2025-02-10,Merchants,2239,Payment for merchants
+2025-02-07,Medicine,3502,Payment for medicine
+2025-02-12,EMIs,1416,Payment for emis
+2025-03-15,Medicine,4372,Payment for medicine
+2025-03-17,Online Shopping,4966,Payment for online shopping
+2025-03-17,EMIs,2362,Payment for emis
+2025-03-08,Online Shopping,928,Payment for online shopping
+2025-03-18,Entertainment,3018,Payment for entertainment
+2025-03-01,Travel,2180,Payment for travel
+2025-03-28,Merchants,4510,Payment for merchants
+2025-03-09,Merchants,2364,Payment for merchants
+2025-03-29,Entertainment,4188,Payment for entertainment
+2025-03-19,Medicine,4107,Payment for medicine
+2025-03-14,Medicine,3397,Payment for medicine
+2025-03-11,Online Shopping,3686,Payment for online shopping
+2025-03-25,Travel,3713,Payment for travel
+2025-03-26,EMIs,2450,Payment for emis
+2025-03-13,Merchants,3379,Payment for merchants
+2025-03-02,Online Shopping,2729,Payment for online shopping
+2025-03-26,Travel,793,Payment for travel
+2025-03-17,Travel,3708,Payment for travel
+2025-03-05,Travel,2326,Payment for travel
+2025-03-05,Medicine,665,Payment for medicine
+2025-03-19,Entertainment,3639,Payment for entertainment
+2025-03-17,Online Shopping,423,Payment for online shopping
+2025-03-06,Merchants,3287,Payment for merchants
+2025-03-02,Bills,1484,Payment for bills
+2025-03-15,Online Shopping,2734,Payment for online shopping
+2025-03-09,Merchants,4778,Payment for merchants
+2025-03-16,Merchants,3510,Payment for merchants
+2025-03-23,EMIs,4139,Payment for emis
+2025-03-07,Merchants,3284,Payment for merchants
+2025-03-07,Medicine,4886,Payment for medicine
+2025-03-01,Travel,495,Payment for travel
+2025-03-28,Entertainment,3672,Payment for entertainment
+2025-03-08,Travel,1825,Payment for travel
+2025-03-04,Medicine,3103,Payment for medicine
+2025-03-17,Bills,194,Payment for bills
+2025-03-03,Medicine,3657,Payment for medicine
+2025-03-05,Travel,1887,Payment for travel
+2025-03-26,Merchants,4006,Payment for merchants
+2025-03-18,Entertainment,947,Payment for entertainment
+2025-03-29,Merchants,2317,Payment for merchants
+2025-03-27,Bills,4482,Payment for bills
+2025-03-09,Bills,4649,Payment for bills
+2025-03-21,Online Shopping,1474,Payment for online shopping
+2025-03-31,EMIs,3934,Payment for emis
+2025-03-18,Bills,3021,Payment for bills
+2025-03-19,Merchants,4507,Payment for merchants
+2025-03-10,Bills,1584,Payment for bills
+2025-03-03,Travel,1006,Payment for travel
+2025-03-12,Online Shopping,2826,Payment for online shopping
+2025-03-24,Bills,4459,Payment for bills
+2025-03-29,Medicine,2061,Payment for medicine
+2025-03-29,Medicine,2487,Payment for medicine
+2025-03-28,Bills,695,Payment for bills
+2025-03-21,Online Shopping,1670,Payment for online shopping
+2025-03-20,Bills,1004,Payment for bills
+2025-03-27,Travel,3064,Payment for travel
+2025-03-04,Merchants,2484,Payment for merchants
+2025-03-22,Travel,3171,Payment for travel
+2025-03-22,EMIs,512,Payment for emis
+2025-03-22,Online Shopping,2077,Payment for online shopping
+2025-03-24,EMIs,2008,Payment for emis
+2025-03-15,Travel,4394,Payment for travel
+2025-03-23,EMIs,3523,Payment for emis
+2025-03-17,Medicine,2212,Payment for medicine
+2025-03-02,Merchants,2658,Payment for merchants
+2025-03-07,Medicine,2868,Payment for medicine
+2025-03-18,EMIs,2298,Payment for emis
+2025-03-23,Travel,3244,Payment for travel
+2025-03-18,Entertainment,4358,Payment for entertainment
+2025-03-22,Travel,1745,Payment for travel
+2025-03-21,Medicine,3053,Payment for medicine
+2025-03-30,Travel,4025,Payment for travel
+2025-03-02,EMIs,3744,Payment for emis
+2025-03-15,Travel,4875,Payment for travel
+2025-03-30,Travel,1676,Payment for travel
+2025-03-22,Travel,668,Payment for travel
+2025-03-04,Medicine,2333,Payment for medicine
+2025-03-13,EMIs,1162,Payment for emis
+2025-03-01,EMIs,1385,Payment for emis
+2025-03-26,Medicine,3279,Payment for medicine
+2025-03-02,Online Shopping,2385,Payment for online shopping
+2025-03-29,Merchants,1805,Payment for merchants
+2025-03-20,Merchants,851,Payment for merchants
+2025-03-12,Travel,4866,Payment for travel
+2025-03-31,Entertainment,4717,Payment for entertainment
+2025-03-28,Online Shopping,4654,Payment for online shopping
+2025-03-12,Online Shopping,3808,Payment for online shopping
+2025-03-22,Bills,4189,Payment for bills
+2025-03-01,Bills,2182,Payment for bills
+2025-03-27,Online Shopping,1854,Payment for online shopping
+2025-03-20,Medicine,1675,Payment for medicine
+2025-03-10,Online Shopping,1472,Payment for online shopping
+2025-03-04,Medicine,4523,Payment for medicine
+2025-03-26,EMIs,4187,Payment for emis
+2025-03-24,Entertainment,208,Payment for entertainment
+2025-03-29,Online Shopping,772,Payment for online shopping
+2025-03-10,Travel,2670,Payment for travel
+2025-03-17,Travel,4734,Payment for travel
+2025-03-31,Merchants,3118,Payment for merchants
+2025-03-24,Medicine,3936,Payment for medicine
+2025-03-17,Travel,749,Payment for travel
+2025-03-21,Bills,3233,Payment for bills
+2025-03-19,Online Shopping,298,Payment for online shopping
+2025-03-09,Travel,2898,Payment for travel
+2025-03-12,Travel,3467,Payment for travel
+2025-03-23,Medicine,3055,Payment for medicine
+2025-03-16,Travel,4657,Payment for travel
+2025-03-31,Entertainment,1228,Payment for entertainment
+2025-03-08,Online Shopping,482,Payment for online shopping
+2025-03-01,Medicine,3842,Payment for medicine
+2025-03-09,Entertainment,4836,Payment for entertainment
+2025-03-16,Online Shopping,3077,Payment for online shopping
+2025-03-22,Medicine,4361,Payment for medicine
+2025-03-26,Entertainment,1721,Payment for entertainment
+2025-03-12,Travel,2553,Payment for travel
+2025-03-01,Online Shopping,1412,Payment for online shopping
+2025-03-16,Travel,3141,Payment for travel
+2025-03-20,Medicine,4589,Payment for medicine
+2025-03-28,Bills,3650,Payment for bills
+2025-03-27,Online Shopping,1795,Payment for online shopping
+2025-04-12,Medicine,872,Payment for medicine
+2025-04-12,Travel,2074,Payment for travel
+2025-04-01,Entertainment,3668,Payment for entertainment
+2025-04-05,Online Shopping,3853,Payment for online shopping
+2025-04-30,EMIs,970,Payment for emis
+2025-04-20,Travel,2482,Payment for travel
+2025-04-23,Medicine,715,Payment for medicine
+2025-04-20,Travel,4523,Payment for travel
+2025-04-06,Medicine,4710,Payment for medicine
+2025-04-13,Medicine,3081,Payment for medicine
+2025-04-14,EMIs,3069,Payment for emis
+2025-04-20,Online Shopping,3892,Payment for online shopping
+2025-04-27,EMIs,3805,Payment for emis
+2025-04-23,EMIs,1310,Payment for emis
+2025-04-29,Online Shopping,3933,Payment for online shopping
+2025-04-25,EMIs,1084,Payment for emis
+2025-04-26,Merchants,2900,Payment for merchants
+2025-04-02,Bills,3469,Payment for bills
+2025-04-16,EMIs,616,Payment for emis
+2025-04-15,Entertainment,4867,Payment for entertainment
+2025-04-22,Online Shopping,3133,Payment for online shopping
+2025-04-26,Entertainment,3141,Payment for entertainment
+2025-04-29,Travel,1418,Payment for travel
+2025-04-06,Medicine,2372,Payment for medicine
+2025-04-20,Medicine,277,Payment for medicine
+2025-04-24,Travel,2497,Payment for travel
+2025-04-06,Entertainment,4287,Payment for entertainment
+2025-04-24,Bills,1787,Payment for bills
+2025-04-28,EMIs,4616,Payment for emis
+2025-04-02,Entertainment,4779,Payment for entertainment
+2025-04-12,Entertainment,1783,Payment for entertainment
+2025-04-28,Bills,1660,Payment for bills
+2025-04-21,EMIs,617,Payment for emis
+2025-04-19,Medicine,2781,Payment for medicine
+2025-04-27,Entertainment,2365,Payment for entertainment
+2025-04-22,Bills,4896,Payment for bills
+2025-04-25,Travel,2399,Payment for travel
+2025-04-24,EMIs,4434,Payment for emis
+2025-04-15,Medicine,239,Payment for medicine
+2025-04-01,Bills,2645,Payment for bills
+2025-04-23,Medicine,1975,Payment for medicine
+2025-04-23,EMIs,4888,Payment for emis
+2025-04-09,EMIs,3373,Payment for emis
+2025-04-02,Travel,229,Payment for travel
+2025-04-18,Merchants,1869,Payment for merchants
+2025-04-14,Bills,3697,Payment for bills
+2025-04-20,Online Shopping,4867,Payment for online shopping
+2025-04-13,Medicine,256,Payment for medicine
+2025-04-21,Medicine,3473,Payment for medicine
+2025-04-10,Bills,1817,Payment for bills
+2025-04-07,Bills,104,Payment for bills
+2025-04-17,Travel,2496,Payment for travel
+2025-04-14,Merchants,1266,Payment for merchants
+2025-04-30,Entertainment,1392,Payment for entertainment
+2025-04-26,Medicine,131,Payment for medicine
+2025-04-07,Merchants,2374,Payment for merchants
+2025-04-22,EMIs,1216,Payment for emis
+2025-04-19,Merchants,4171,Payment for merchants
+2025-04-26,Online Shopping,4712,Payment for online shopping
+2025-04-22,Online Shopping,466,Payment for online shopping
+2025-04-23,Travel,1039,Payment for travel
+2025-04-21,Travel,4479,Payment for travel
+2025-04-27,Entertainment,4615,Payment for entertainment
+2025-04-30,Entertainment,3468,Payment for entertainment
+2025-04-22,Entertainment,4801,Payment for entertainment
+2025-04-13,Bills,2546,Payment for bills
+2025-04-21,Medicine,546,Payment for medicine
+2025-04-16,Online Shopping,4861,Payment for online shopping
+2025-04-12,Merchants,1480,Payment for merchants
+2025-04-04,Bills,1446,Payment for bills
+2025-04-08,EMIs,3447,Payment for emis
+2025-04-20,Medicine,271,Payment for medicine
+2025-04-04,Entertainment,1311,Payment for entertainment
+2025-04-27,Online Shopping,4354,Payment for online shopping
+2025-04-21,Online Shopping,3781,Payment for online shopping
+2025-04-22,Bills,798,Payment for bills
+2025-04-01,Bills,2957,Payment for bills
+2025-04-16,EMIs,1822,Payment for emis
+2025-04-16,Online Shopping,1899,Payment for online shopping
+2025-04-01,Entertainment,3554,Payment for entertainment
+2025-04-14,Travel,2580,Payment for travel
+2025-04-20,EMIs,193,Payment for emis
+2025-04-11,Bills,2270,Payment for bills
+2025-04-21,Online Shopping,2275,Payment for online shopping
+2025-04-16,Bills,3708,Payment for bills
+2025-04-06,EMIs,2495,Payment for emis
+2025-04-14,Medicine,2790,Payment for medicine
+2025-04-11,Entertainment,110,Payment for entertainment
+2025-04-20,Travel,2173,Payment for travel
+2025-04-20,Medicine,4450,Payment for medicine
+2025-04-06,Travel,2470,Payment for travel
+2025-04-27,Travel,4078,Payment for travel
+2025-04-06,Entertainment,4993,Payment for entertainment
+2025-04-16,Merchants,398,Payment for merchants
+2025-04-29,Medicine,3121,Payment for medicine
+2025-04-24,Travel,2882,Payment for travel
+2025-04-27,EMIs,297,Payment for emis
+2025-04-12,Entertainment,1856,Payment for entertainment
+2025-04-21,Entertainment,2905,Payment for entertainment
+2025-04-04,Travel,962,Payment for travel
+2025-04-26,Merchants,2667,Payment for merchants
+2025-04-23,Travel,1076,Payment for travel
+2025-04-07,Travel,538,Payment for travel
+2025-04-16,Travel,1521,Payment for travel
+2025-04-22,Merchants,3611,Payment for merchants
+2025-04-11,Merchants,1879,Payment for merchants
+2025-04-16,Medicine,2479,Payment for medicine
+2025-04-01,Bills,3089,Payment for bills
+2025-04-06,Medicine,1869,Payment for medicine
+2025-04-27,Merchants,2432,Payment for merchants
+2025-04-25,Merchants,361,Payment for merchants
+2025-04-04,Online Shopping,790,Payment for online shopping
+2025-04-04,Merchants,4125,Payment for merchants
+2025-04-07,Entertainment,3145,Payment for entertainment
+2025-04-29,Bills,3062,Payment for bills
+2025-04-07,Medicine,4891,Payment for medicine
+2025-04-24,EMIs,3763,Payment for emis
+2025-04-06,Bills,4881,Payment for bills
+2025-04-21,Merchants,4982,Payment for merchants
+2025-04-06,Online Shopping,300,Payment for online shopping
+2025-05-01,Medicine,2387,Payment for medicine
+2025-05-30,Online Shopping,333,Payment for online shopping
+2025-05-24,Medicine,1405,Payment for medicine
+2025-05-14,Travel,3882,Payment for travel
+2025-05-25,Bills,592,Payment for bills
+2025-05-07,Bills,2169,Payment for bills
+2025-05-27,Bills,4454,Payment for bills
+2025-05-30,Merchants,739,Payment for merchants
+2025-05-29,Merchants,975,Payment for merchants
+2025-05-05,Bills,3573,Payment for bills
+2025-05-28,Online Shopping,742,Payment for online shopping
+2025-05-24,Bills,1279,Payment for bills
+2025-05-11,EMIs,1020,Payment for emis
+2025-05-13,Merchants,1926,Payment for merchants
+2025-05-03,Travel,1414,Payment for travel
+2025-05-14,Bills,1832,Payment for bills
+2025-05-05,Medicine,2232,Payment for medicine
+2025-05-30,Travel,4077,Payment for travel
+2025-05-10,Merchants,2994,Payment for merchants
+2025-05-31,EMIs,2140,Payment for emis
+2025-05-28,EMIs,2763,Payment for emis
+2025-05-24,EMIs,2938,Payment for emis
+2025-05-12,Entertainment,2649,Payment for entertainment
+2025-05-27,Travel,671,Payment for travel
+2025-05-07,Travel,3806,Payment for travel
+2025-05-21,Bills,1392,Payment for bills
+2025-05-18,EMIs,3166,Payment for emis
+2025-05-11,Online Shopping,2552,Payment for online shopping
+2025-05-23,Bills,3781,Payment for bills
+2025-05-29,Travel,1646,Payment for travel
+2025-05-24,Merchants,4684,Payment for merchants
+2025-05-14,Bills,3195,Payment for bills
+2025-05-23,Online Shopping,2711,Payment for online shopping
+2025-05-06,EMIs,4782,Payment for emis
+2025-05-30,Online Shopping,4536,Payment for online shopping
+2025-05-02,Travel,932,Payment for travel
+2025-05-09,Merchants,4992,Payment for merchants
+2025-05-20,Online Shopping,780,Payment for online shopping
+2025-05-24,Travel,504,Payment for travel
+2025-05-21,Entertainment,161,Payment for entertainment
+2025-05-10,Online Shopping,4444,Payment for online shopping
+2025-05-14,Online Shopping,1252,Payment for online shopping
+2025-05-16,Medicine,4729,Payment for medicine
+2025-05-15,Entertainment,3983,Payment for entertainment
+2025-05-22,Bills,1683,Payment for bills
+2025-05-18,Merchants,4733,Payment for merchants
+2025-05-11,Medicine,1060,Payment for medicine
+2025-05-20,Bills,1183,Payment for bills
+2025-05-01,EMIs,1031,Payment for emis
+2025-05-28,Online Shopping,3966,Payment for online shopping
+2025-05-29,Merchants,2758,Payment for merchants
+2025-05-19,Bills,1943,Payment for bills
+2025-05-12,Entertainment,3853,Payment for entertainment
+2025-05-10,Online Shopping,3832,Payment for online shopping
+2025-05-10,Merchants,2153,Payment for merchants
+2025-05-12,EMIs,1634,Payment for emis
+2025-05-28,Travel,3585,Payment for travel
+2025-05-03,Entertainment,3465,Payment for entertainment
+2025-05-09,Entertainment,3082,Payment for entertainment
+2025-05-29,Travel,3843,Payment for travel
+2025-05-31,Entertainment,585,Payment for entertainment
+2025-05-11,EMIs,2334,Payment for emis
+2025-05-05,Bills,1359,Payment for bills
+2025-05-27,Medicine,1382,Payment for medicine
+2025-05-09,EMIs,3904,Payment for emis
+2025-05-19,Merchants,4898,Payment for merchants
+2025-05-26,Online Shopping,2802,Payment for online shopping
+2025-05-01,Merchants,479,Payment for merchants
+2025-05-27,Medicine,3150,Payment for medicine
+2025-05-24,Online Shopping,1271,Payment for online shopping
+2025-05-19,Online Shopping,3929,Payment for online shopping
+2025-05-12,Medicine,2570,Payment for medicine
+2025-05-22,EMIs,1384,Payment for emis
+2025-05-27,EMIs,2955,Payment for emis
+2025-05-20,Medicine,1747,Payment for medicine
+2025-05-28,Merchants,1215,Payment for merchants
+2025-05-09,Online Shopping,3495,Payment for online shopping
+2025-05-10,Travel,4521,Payment for travel
+2025-05-27,Entertainment,2294,Payment for entertainment
+2025-05-05,Bills,3209,Payment for bills
+2025-05-20,Merchants,706,Payment for merchants
+2025-05-16,EMIs,2992,Payment for emis
+2025-05-24,Merchants,1545,Payment for merchants
+2025-05-27,Online Shopping,3211,Payment for online shopping
+2025-05-14,Bills,2693,Payment for bills
+2025-05-06,Online Shopping,1786,Payment for online shopping
+2025-05-04,Travel,2929,Payment for travel
+2025-05-10,Bills,2004,Payment for bills
+2025-05-31,Bills,2140,Payment for bills
+2025-05-16,Online Shopping,2208,Payment for online shopping
+2025-05-06,Bills,3585,Payment for bills
+2025-05-25,Medicine,3410,Payment for medicine
+2025-05-14,Online Shopping,3350,Payment for online shopping
+2025-05-12,Bills,2918,Payment for bills
+2025-05-20,Bills,1103,Payment for bills
+2025-05-16,Entertainment,3251,Payment for entertainment
+2025-05-09,Online Shopping,1193,Payment for online shopping
+2025-05-25,Entertainment,2776,Payment for entertainment
+2025-05-09,Travel,3247,Payment for travel
+2025-05-21,Entertainment,528,Payment for entertainment
+2025-05-22,Online Shopping,2778,Payment for online shopping
+2025-05-14,Bills,984,Payment for bills
+2025-05-21,Entertainment,1384,Payment for entertainment
+2025-05-03,Entertainment,1714,Payment for entertainment
+2025-05-03,Travel,2584,Payment for travel
+2025-05-22,Merchants,4843,Payment for merchants
+2025-05-18,Medicine,1066,Payment for medicine
+2025-05-27,Merchants,1359,Payment for merchants
+2025-05-18,EMIs,4440,Payment for emis
+2025-05-20,Entertainment,3917,Payment for entertainment
+2025-05-16,Bills,3939,Payment for bills
+2025-05-13,Medicine,4606,Payment for medicine
+2025-05-31,Medicine,2820,Payment for medicine
+2025-05-21,Merchants,409,Payment for merchants
+2025-05-30,EMIs,3653,Payment for emis
+2025-05-28,Medicine,4883,Payment for medicine
+2025-05-23,Bills,1793,Payment for bills
+2025-05-24,EMIs,3107,Payment for emis
+2025-05-01,Travel,2413,Payment for travel
+2025-05-22,Medicine,4874,Payment for medicine
+2025-06-11,Travel,1060,Payment for travel
+2025-06-21,Travel,3312,Payment for travel
+2025-06-23,Medicine,4448,Payment for medicine
+2025-06-17,Travel,2310,Payment for travel
+2025-06-26,Travel,2127,Payment for travel
+2025-06-18,Merchants,2929,Payment for merchants
+2025-06-29,Entertainment,1291,Payment for entertainment
+2025-06-22,EMIs,308,Payment for emis
+2025-06-04,Online Shopping,3072,Payment for online shopping
+2025-06-16,Bills,3838,Payment for bills
+2025-06-09,EMIs,4892,Payment for emis
+2025-06-09,Travel,4974,Payment for travel
+2025-06-09,Travel,2557,Payment for travel
+2025-06-05,Travel,4587,Payment for travel
+2025-06-09,Merchants,1323,Payment for merchants
+2025-06-12,Online Shopping,4969,Payment for online shopping
+2025-06-08,Bills,3024,Payment for bills
+2025-06-02,Entertainment,604,Payment for entertainment
+2025-06-04,Online Shopping,2687,Payment for online shopping
+2025-06-27,Merchants,2196,Payment for merchants
+2025-06-19,Entertainment,1044,Payment for entertainment
+2025-06-16,Travel,1715,Payment for travel
+2025-06-22,Entertainment,701,Payment for entertainment
+2025-06-11,Entertainment,2206,Payment for entertainment
+2025-06-05,Entertainment,2601,Payment for entertainment
+2025-06-16,Merchants,1985,Payment for merchants
+2025-06-16,Entertainment,4226,Payment for entertainment
+2025-06-30,Online Shopping,3649,Payment for online shopping
+2025-06-25,Bills,840,Payment for bills
+2025-06-14,Medicine,4163,Payment for medicine
+2025-06-16,EMIs,314,Payment for emis
+2025-06-06,Online Shopping,1468,Payment for online shopping
+2025-06-24,Online Shopping,675,Payment for online shopping
+2025-06-28,EMIs,2702,Payment for emis
+2025-06-20,EMIs,1095,Payment for emis
+2025-06-20,EMIs,1424,Payment for emis
+2025-06-16,Medicine,3150,Payment for medicine
+2025-06-26,Travel,764,Payment for travel
+2025-06-26,Merchants,576,Payment for merchants
+2025-06-14,EMIs,2837,Payment for emis
+2025-06-06,EMIs,4050,Payment for emis
+2025-06-14,Medicine,4206,Payment for medicine
+2025-06-20,Medicine,3611,Payment for medicine
+2025-06-23,EMIs,2911,Payment for emis
+2025-06-22,Medicine,3453,Payment for medicine
+2025-06-05,Travel,4317,Payment for travel
+2025-06-28,Merchants,3862,Payment for merchants
+2025-06-25,EMIs,413,Payment for emis
+2025-06-26,EMIs,4229,Payment for emis
+2025-06-29,Merchants,2102,Payment for merchants
+2025-06-23,Entertainment,3731,Payment for entertainment
+2025-06-03,Entertainment,1081,Payment for entertainment
+2025-06-23,EMIs,914,Payment for emis
+2025-06-21,Online Shopping,2685,Payment for online shopping
+2025-06-27,Merchants,997,Payment for merchants
+2025-06-10,Travel,304,Payment for travel
+2025-06-24,EMIs,668,Payment for emis
+2025-06-15,Travel,4957,Payment for travel
+2025-06-02,EMIs,3786,Payment for emis
+2025-06-16,EMIs,906,Payment for emis
+2025-06-29,Medicine,2667,Payment for medicine
+2025-06-17,Travel,1119,Payment for travel
+2025-06-23,Entertainment,774,Payment for entertainment
+2025-06-21,Online Shopping,2735,Payment for online shopping
+2025-06-26,Bills,2507,Payment for bills
+2025-06-30,EMIs,280,Payment for emis
+2025-06-28,Bills,3601,Payment for bills
+2025-06-07,EMIs,3290,Payment for emis
+2025-06-14,Bills,3821,Payment for bills
+2025-06-17,Online Shopping,3114,Payment for online shopping
+2025-06-15,Medicine,486,Payment for medicine
+2025-06-02,Medicine,660,Payment for medicine
+2025-06-18,Merchants,305,Payment for merchants
+2025-06-05,Merchants,4127,Payment for merchants
+2025-06-20,Bills,2228,Payment for bills
+2025-06-09,Travel,3362,Payment for travel
+2025-06-14,Merchants,4224,Payment for merchants
+2025-06-06,Online Shopping,1766,Payment for online shopping
+2025-06-27,EMIs,1619,Payment for emis
+2025-06-09,Merchants,4404,Payment for merchants
+2025-06-04,EMIs,3154,Payment for emis
+2025-06-16,EMIs,4151,Payment for emis
+2025-06-13,EMIs,1059,Payment for emis
+2025-06-12,Online Shopping,114,Payment for online shopping
+2025-06-24,Bills,605,Payment for bills
+2025-06-17,Online Shopping,681,Payment for online shopping
+2025-06-06,Bills,4170,Payment for bills
+2025-06-29,Medicine,731,Payment for medicine
+2025-06-24,Medicine,859,Payment for medicine
+2025-06-25,Travel,651,Payment for travel
+2025-06-09,Online Shopping,1818,Payment for online shopping
+2025-06-28,Online Shopping,4390,Payment for online shopping
+2025-06-01,Travel,1908,Payment for travel
+2025-06-17,Travel,4318,Payment for travel
+2025-06-24,Travel,758,Payment for travel
+2025-06-08,EMIs,1946,Payment for emis
+2025-06-04,Bills,2576,Payment for bills
+2025-06-22,Medicine,4519,Payment for medicine
+2025-06-20,Travel,1798,Payment for travel
+2025-06-25,Bills,1450,Payment for bills
+2025-06-10,Medicine,1054,Payment for medicine
+2025-06-21,Online Shopping,2916,Payment for online shopping
+2025-06-03,Travel,1874,Payment for travel
+2025-06-06,Entertainment,2461,Payment for entertainment
+2025-06-25,EMIs,3001,Payment for emis
+2025-06-04,Entertainment,3094,Payment for entertainment
+2025-06-08,Online Shopping,636,Payment for online shopping
+2025-06-30,Bills,4172,Payment for bills
+2025-06-28,Medicine,1029,Payment for medicine
+2025-06-30,Online Shopping,1801,Payment for online shopping
+2025-06-23,Merchants,833,Payment for merchants
+2025-06-12,Merchants,2772,Payment for merchants
+2025-06-07,Online Shopping,711,Payment for online shopping
+2025-06-17,Medicine,1726,Payment for medicine
+2025-06-04,EMIs,4670,Payment for emis
+2025-06-03,Merchants,2218,Payment for merchants
+2025-06-05,Medicine,4089,Payment for medicine
+2025-06-30,Medicine,4474,Payment for medicine
+2025-06-18,Entertainment,1662,Payment for entertainment
+2025-06-12,Entertainment,1047,Payment for entertainment
+2025-07-14,Travel,3207,Payment for travel
+2025-07-14,Merchants,4662,Payment for merchants
+2025-07-12,Entertainment,864,Payment for entertainment
+2025-07-25,EMIs,2712,Payment for emis
+2025-07-15,EMIs,3872,Payment for emis
+2025-07-12,Merchants,3606,Payment for merchants
+2025-07-04,Bills,2075,Payment for bills
+2025-07-17,Travel,4991,Payment for travel
+2025-07-14,EMIs,1824,Payment for emis
+2025-07-14,Medicine,1743,Payment for medicine
+2025-07-25,Online Shopping,2576,Payment for online shopping
+2025-07-03,Online Shopping,1897,Payment for online shopping
+2025-07-29,Online Shopping,4523,Payment for online shopping
+2025-07-16,Medicine,3298,Payment for medicine
+2025-07-22,Entertainment,770,Payment for entertainment
+2025-07-14,EMIs,1445,Payment for emis
+2025-07-30,EMIs,1574,Payment for emis
+2025-07-11,Entertainment,1909,Payment for entertainment
+2025-07-02,Bills,543,Payment for bills
+2025-07-20,Medicine,3119,Payment for medicine
+2025-07-07,Merchants,1429,Payment for merchants
+2025-07-10,Online Shopping,1029,Payment for online shopping
+2025-07-10,Online Shopping,116,Payment for online shopping
+2025-07-23,Bills,1477,Payment for bills
+2025-07-31,EMIs,2216,Payment for emis
+2025-07-05,Online Shopping,4791,Payment for online shopping
+2025-07-21,Travel,4556,Payment for travel
+2025-07-11,Merchants,1899,Payment for merchants
+2025-07-14,EMIs,1687,Payment for emis
+2025-07-13,EMIs,2542,Payment for emis
+2025-07-07,Bills,1589,Payment for bills
+2025-07-03,EMIs,764,Payment for emis
+2025-07-08,Medicine,4953,Payment for medicine
+2025-07-20,EMIs,3883,Payment for emis
+2025-07-06,Medicine,979,Payment for medicine
+2025-07-03,Merchants,3230,Payment for merchants
+2025-07-20,Entertainment,1182,Payment for entertainment
+2025-07-18,EMIs,1140,Payment for emis
+2025-07-06,EMIs,1538,Payment for emis
+2025-07-21,Entertainment,1149,Payment for entertainment
+2025-07-04,Online Shopping,2864,Payment for online shopping
+2025-07-01,Medicine,1416,Payment for medicine
+2025-07-20,Travel,4828,Payment for travel
+2025-07-13,EMIs,4343,Payment for emis
+2025-07-11,Medicine,2853,Payment for medicine
+2025-07-21,EMIs,2776,Payment for emis
+2025-07-21,Online Shopping,2921,Payment for online shopping
+2025-07-12,Merchants,3299,Payment for merchants
+2025-07-13,Merchants,4462,Payment for merchants
+2025-07-22,Merchants,3778,Payment for merchants
+2025-07-09,Merchants,3794,Payment for merchants
+2025-07-09,Bills,3523,Payment for bills
+2025-07-06,Online Shopping,4332,Payment for online shopping
+2025-07-15,Travel,119,Payment for travel
+2025-07-12,Travel,232,Payment for travel
+2025-07-29,Merchants,471,Payment for merchants
+2025-07-22,Medicine,2953,Payment for medicine
+2025-07-26,Travel,4234,Payment for travel
+2025-07-05,Medicine,4993,Payment for medicine
+2025-07-14,Medicine,3694,Payment for medicine
+2025-07-13,Bills,3278,Payment for bills
+2025-07-21,Online Shopping,2307,Payment for online shopping
+2025-07-04,Merchants,469,Payment for merchants
+2025-07-11,Bills,3296,Payment for bills
+2025-07-11,Entertainment,4403,Payment for entertainment
+2025-07-31,Merchants,4127,Payment for merchants
+2025-07-23,Medicine,112,Payment for medicine
+2025-07-17,Medicine,1029,Payment for medicine
+2025-07-05,EMIs,4282,Payment for emis
+2025-07-03,Travel,1045,Payment for travel
+2025-07-27,Travel,4565,Payment for travel
+2025-07-25,Entertainment,4436,Payment for entertainment
+2025-07-15,Travel,1309,Payment for travel
+2025-07-23,Entertainment,2458,Payment for entertainment
+2025-07-24,Bills,4846,Payment for bills
+2025-07-31,Entertainment,4677,Payment for entertainment
+2025-07-09,Travel,2237,Payment for travel
+2025-07-28,Online Shopping,4388,Payment for online shopping
+2025-07-04,Entertainment,2819,Payment for entertainment
+2025-07-08,Merchants,3075,Payment for merchants
+2025-07-19,Medicine,1062,Payment for medicine
+2025-07-02,Entertainment,947,Payment for entertainment
+2025-07-30,Bills,4273,Payment for bills
+2025-07-30,Bills,3984,Payment for bills
+2025-07-24,Medicine,3974,Payment for medicine
+2025-07-11,Online Shopping,2796,Payment for online shopping
+2025-07-08,Entertainment,3069,Payment for entertainment
+2025-07-29,Entertainment,186,Payment for entertainment
+2025-07-15,Travel,2665,Payment for travel
+2025-07-04,Merchants,4547,Payment for merchants
+2025-07-20,Bills,1886,Payment for bills
+2025-07-04,Online Shopping,1184,Payment for online shopping
+2025-07-24,Bills,4067,Payment for bills
+2025-07-29,Merchants,2122,Payment for merchants
+2025-07-30,Travel,4901,Payment for travel
+2025-07-17,EMIs,3973,Payment for emis
+2025-07-12,Entertainment,801,Payment for entertainment
+2025-07-03,Merchants,3680,Payment for merchants
+2025-07-08,Bills,2856,Payment for bills
+2025-07-22,Travel,1020,Payment for travel
+2025-07-05,Merchants,4502,Payment for merchants
+2025-07-02,EMIs,636,Payment for emis
+2025-07-18,Merchants,4771,Payment for merchants
+2025-07-26,Travel,3813,Payment for travel
+2025-07-31,Medicine,4788,Payment for medicine
+2025-07-31,Entertainment,2369,Payment for entertainment
+2025-07-28,Entertainment,4141,Payment for entertainment
+2025-07-18,Online Shopping,3768,Payment for online shopping
+2025-07-23,Medicine,1740,Payment for medicine
+2025-07-10,EMIs,1781,Payment for emis
+2025-07-31,EMIs,1169,Payment for emis
+2025-07-15,Medicine,2207,Payment for medicine
+2025-07-27,Online Shopping,1666,Payment for online shopping
+2025-07-25,EMIs,4743,Payment for emis
+2025-07-12,Merchants,4965,Payment for merchants
+2025-07-30,Bills,1706,Payment for bills
+2025-07-22,Bills,4729,Payment for bills
+2025-07-08,EMIs,2433,Payment for emis
+2025-07-16,Bills,465,Payment for bills
+2025-07-20,Online Shopping,1014,Payment for online shopping
+2025-08-19,Bills,4523,Payment for bills
+2025-08-07,Bills,377,Payment for bills
+2025-08-01,Merchants,4146,Payment for merchants
+2025-08-07,Bills,4803,Payment for bills
+2025-08-29,EMIs,1136,Payment for emis
+2025-08-16,Merchants,3879,Payment for merchants
+2025-08-16,EMIs,2592,Payment for emis
+2025-08-18,EMIs,997,Payment for emis
+2025-08-21,Medicine,1335,Payment for medicine
+2025-08-04,Entertainment,1332,Payment for entertainment
+2025-08-01,Travel,321,Payment for travel
+2025-08-11,EMIs,3923,Payment for emis
+2025-08-10,Entertainment,4660,Payment for entertainment
+2025-08-04,Entertainment,3717,Payment for entertainment
+2025-08-15,Bills,1855,Payment for bills
+2025-08-06,EMIs,2988,Payment for emis
+2025-08-18,EMIs,1888,Payment for emis
+2025-08-16,Online Shopping,2919,Payment for online shopping
+2025-08-20,EMIs,2896,Payment for emis
+2025-08-14,Bills,3800,Payment for bills
+2025-08-17,EMIs,221,Payment for emis
+2025-08-20,Medicine,530,Payment for medicine
+2025-08-15,Medicine,279,Payment for medicine
+2025-08-06,Merchants,4873,Payment for merchants
+2025-08-17,Online Shopping,3485,Payment for online shopping
+2025-08-19,Merchants,1167,Payment for merchants
+2025-08-21,EMIs,2068,Payment for emis
+2025-08-18,Entertainment,233,Payment for entertainment
+2025-08-11,Travel,4546,Payment for travel
+2025-08-14,Entertainment,665,Payment for entertainment
+2025-08-26,Entertainment,3463,Payment for entertainment
+2025-08-19,Online Shopping,1359,Payment for online shopping
+2025-08-12,EMIs,3415,Payment for emis
+2025-08-23,Online Shopping,3532,Payment for online shopping
+2025-08-31,Bills,1126,Payment for bills
+2025-08-18,Travel,4467,Payment for travel
+2025-08-04,Entertainment,4098,Payment for entertainment
+2025-08-14,Bills,1227,Payment for bills
+2025-08-26,Travel,3491,Payment for travel
+2025-08-06,Travel,3414,Payment for travel
+2025-08-01,Entertainment,2970,Payment for entertainment
+2025-08-23,Merchants,2000,Payment for merchants
+2025-08-11,Travel,1059,Payment for travel
+2025-08-20,EMIs,3371,Payment for emis
+2025-08-08,Merchants,3329,Payment for merchants
+2025-08-01,Bills,1155,Payment for bills
+2025-08-03,Travel,3947,Payment for travel
+2025-08-21,EMIs,1565,Payment for emis
+2025-08-15,Online Shopping,4750,Payment for online shopping
+2025-08-20,Online Shopping,2836,Payment for online shopping
+2025-08-06,Medicine,580,Payment for medicine
+2025-08-02,EMIs,3538,Payment for emis
+2025-08-21,Medicine,2669,Payment for medicine
+2025-08-19,Merchants,2730,Payment for merchants
+2025-08-26,Medicine,4536,Payment for medicine
+2025-08-10,Travel,2390,Payment for travel
+2025-08-19,Medicine,1960,Payment for medicine
+2025-08-17,Travel,3369,Payment for travel
+2025-08-31,Medicine,2833,Payment for medicine
+2025-08-18,Merchants,2321,Payment for merchants
+2025-08-29,EMIs,2378,Payment for emis
+2025-08-11,Entertainment,1698,Payment for entertainment
+2025-08-29,Bills,4712,Payment for bills
+2025-08-13,Entertainment,4772,Payment for entertainment
+2025-08-24,Online Shopping,3916,Payment for online shopping
+2025-08-14,Travel,3840,Payment for travel
+2025-08-21,Travel,1866,Payment for travel
+2025-08-09,Medicine,1731,Payment for medicine
+2025-08-11,Online Shopping,3840,Payment for online shopping
+2025-08-04,EMIs,3948,Payment for emis
+2025-08-14,Medicine,3858,Payment for medicine
+2025-08-13,Online Shopping,620,Payment for online shopping
+2025-08-13,Merchants,2712,Payment for merchants
+2025-08-26,Bills,3174,Payment for bills
+2025-08-20,EMIs,3206,Payment for emis
+2025-08-07,Online Shopping,3039,Payment for online shopping
+2025-08-02,EMIs,3810,Payment for emis
+2025-08-28,EMIs,3286,Payment for emis
+2025-08-09,Online Shopping,2095,Payment for online shopping
+2025-08-10,EMIs,2285,Payment for emis
+2025-08-14,Bills,3455,Payment for bills
+2025-08-26,EMIs,4509,Payment for emis
+2025-08-13,EMIs,3100,Payment for emis
+2025-08-20,Online Shopping,1911,Payment for online shopping
+2025-08-06,EMIs,4368,Payment for emis
+2025-08-03,Medicine,1711,Payment for medicine
+2025-08-18,Merchants,2315,Payment for merchants
+2025-08-24,Travel,1004,Payment for travel
+2025-08-15,Bills,2914,Payment for bills
+2025-08-29,EMIs,3399,Payment for emis
+2025-08-20,EMIs,3178,Payment for emis
+2025-08-14,EMIs,2119,Payment for emis
+2025-08-13,EMIs,3822,Payment for emis
+2025-08-07,Merchants,780,Payment for merchants
+2025-08-21,Entertainment,2188,Payment for entertainment
+2025-08-17,Entertainment,3838,Payment for entertainment
+2025-08-04,Online Shopping,2791,Payment for online shopping
+2025-08-18,Online Shopping,4959,Payment for online shopping
+2025-08-04,Medicine,367,Payment for medicine
+2025-08-22,Online Shopping,4699,Payment for online shopping
+2025-08-03,EMIs,741,Payment for emis
+2025-08-10,EMIs,3275,Payment for emis
+2025-08-23,Online Shopping,3424,Payment for online shopping
+2025-08-23,Bills,1361,Payment for bills
+2025-08-06,Merchants,3774,Payment for merchants
+2025-08-04,Online Shopping,2784,Payment for online shopping
+2025-08-21,Travel,3604,Payment for travel
+2025-08-05,Medicine,3650,Payment for medicine
+2025-08-03,Merchants,3894,Payment for merchants
+2025-08-21,Bills,4258,Payment for bills
+2025-08-03,EMIs,4104,Payment for emis
+2025-08-25,Online Shopping,1997,Payment for online shopping
+2025-08-24,Entertainment,4307,Payment for entertainment
+2025-08-06,Online Shopping,3453,Payment for online shopping
+2025-08-23,Bills,4928,Payment for bills
+2025-08-24,EMIs,395,Payment for emis
+2025-08-21,Entertainment,712,Payment for entertainment
+2025-08-02,Bills,288,Payment for bills
+2025-08-16,Online Shopping,4445,Payment for online shopping
+2025-08-02,Bills,4901,Payment for bills
+2025-09-22,Travel,391,Payment for travel
+2025-09-12,EMIs,4954,Payment for emis
+2025-09-05,Bills,3710,Payment for bills
+2025-09-22,Online Shopping,3026,Payment for online shopping
+2025-09-18,EMIs,2371,Payment for emis
+2025-09-23,Merchants,2489,Payment for merchants
+2025-09-16,Bills,3166,Payment for bills
+2025-09-17,Medicine,3230,Payment for medicine
+2025-09-09,Medicine,452,Payment for medicine
+2025-09-25,Medicine,4436,Payment for medicine
+2025-09-13,Bills,4326,Payment for bills
+2025-09-15,Online Shopping,2215,Payment for online shopping
+2025-09-03,Medicine,1492,Payment for medicine
+2025-09-17,Travel,3558,Payment for travel
+2025-09-12,Bills,2204,Payment for bills
+2025-09-20,Travel,1278,Payment for travel
+2025-09-22,Online Shopping,4956,Payment for online shopping
+2025-09-26,Travel,1282,Payment for travel
+2025-09-23,Entertainment,2677,Payment for entertainment
+2025-09-20,Online Shopping,4070,Payment for online shopping
+2025-09-10,Bills,4233,Payment for bills
+2025-09-13,Travel,2518,Payment for travel
+2025-09-18,Entertainment,2462,Payment for entertainment
+2025-09-07,Online Shopping,4416,Payment for online shopping
+2025-09-24,Medicine,366,Payment for medicine
+2025-09-11,Medicine,2568,Payment for medicine
+2025-09-01,Merchants,4636,Payment for merchants
+2025-09-01,EMIs,1684,Payment for emis
+2025-09-22,Merchants,317,Payment for merchants
+2025-09-20,Entertainment,4228,Payment for entertainment
+2025-09-20,Merchants,1820,Payment for merchants
+2025-09-09,Bills,295,Payment for bills
+2025-09-01,Medicine,2802,Payment for medicine
+2025-09-21,Online Shopping,2605,Payment for online shopping
+2025-09-01,Medicine,1392,Payment for medicine
+2025-09-20,Merchants,953,Payment for merchants
+2025-09-18,Medicine,3672,Payment for medicine
+2025-09-11,Bills,1663,Payment for bills
+2025-09-02,EMIs,937,Payment for emis
+2025-09-17,Entertainment,1770,Payment for entertainment
+2025-09-18,Bills,581,Payment for bills
+2025-09-17,Medicine,973,Payment for medicine
+2025-09-25,Medicine,2743,Payment for medicine
+2025-09-20,Medicine,2369,Payment for medicine
+2025-09-10,Travel,4670,Payment for travel
+2025-09-29,Travel,3853,Payment for travel
+2025-09-01,Online Shopping,4472,Payment for online shopping
+2025-09-28,EMIs,1660,Payment for emis
+2025-09-13,Online Shopping,912,Payment for online shopping
+2025-09-21,Online Shopping,1565,Payment for online shopping
+2025-09-14,Merchants,3574,Payment for merchants
+2025-09-24,Entertainment,3144,Payment for entertainment
+2025-09-08,Bills,3698,Payment for bills
+2025-09-26,Travel,380,Payment for travel
+2025-09-28,Medicine,4596,Payment for medicine
+2025-09-04,Bills,401,Payment for bills
+2025-09-06,Online Shopping,1364,Payment for online shopping
+2025-09-25,Medicine,1991,Payment for medicine
+2025-09-09,Merchants,3260,Payment for merchants
+2025-09-19,Travel,2825,Payment for travel
+2025-09-12,Online Shopping,138,Payment for online shopping
+2025-09-23,Medicine,2986,Payment for medicine
+2025-09-12,Online Shopping,2751,Payment for online shopping
+2025-09-08,EMIs,104,Payment for emis
+2025-09-29,Travel,242,Payment for travel
+2025-09-08,Entertainment,3341,Payment for entertainment
+2025-09-11,EMIs,4987,Payment for emis
+2025-09-28,Online Shopping,3470,Payment for online shopping
+2025-09-15,Entertainment,4019,Payment for entertainment
+2025-09-21,Travel,4480,Payment for travel
+2025-09-13,Bills,1395,Payment for bills
+2025-09-07,Online Shopping,1769,Payment for online shopping
+2025-09-02,Medicine,2188,Payment for medicine
+2025-09-09,Bills,4602,Payment for bills
+2025-09-04,Medicine,1749,Payment for medicine
+2025-09-28,Online Shopping,2019,Payment for online shopping
+2025-09-30,EMIs,2360,Payment for emis
+2025-09-01,Medicine,4970,Payment for medicine
+2025-09-07,Travel,2670,Payment for travel
+2025-09-10,Entertainment,3631,Payment for entertainment
+2025-09-23,Bills,3674,Payment for bills
+2025-09-17,Bills,1595,Payment for bills
+2025-09-13,Entertainment,3298,Payment for entertainment
+2025-09-04,Travel,2675,Payment for travel
+2025-09-02,Merchants,4056,Payment for merchants
+2025-09-15,Online Shopping,2638,Payment for online shopping
+2025-09-07,Travel,4251,Payment for travel
+2025-09-19,Medicine,4342,Payment for medicine
+2025-09-01,Merchants,4932,Payment for merchants
+2025-09-18,Online Shopping,3372,Payment for online shopping
+2025-09-26,EMIs,1532,Payment for emis
+2025-09-19,Online Shopping,2842,Payment for online shopping
+2025-09-25,Medicine,4202,Payment for medicine
+2025-09-12,Entertainment,2351,Payment for entertainment
+2025-09-01,Medicine,3750,Payment for medicine
+2025-09-14,Bills,3386,Payment for bills
+2025-09-16,Medicine,2761,Payment for medicine
+2025-09-02,Online Shopping,1927,Payment for online shopping
+2025-09-05,Bills,243,Payment for bills
+2025-09-13,Travel,4529,Payment for travel
+2025-09-09,Travel,389,Payment for travel
+2025-09-28,Travel,4691,Payment for travel
+2025-09-20,Medicine,2133,Payment for medicine
+2025-09-28,EMIs,2027,Payment for emis
+2025-09-05,Online Shopping,2668,Payment for online shopping
+2025-09-28,Online Shopping,2046,Payment for online shopping
+2025-09-28,Merchants,765,Payment for merchants
+2025-09-02,Medicine,2357,Payment for medicine
+2025-09-11,Entertainment,2574,Payment for entertainment
+2025-09-24,Online Shopping,1665,Payment for online shopping
+2025-09-07,Merchants,1994,Payment for merchants
+2025-09-27,Bills,3801,Payment for bills
+2025-09-09,Bills,4686,Payment for bills
+2025-09-08,Entertainment,4701,Payment for entertainment
+2025-09-13,Bills,2063,Payment for bills
+2025-09-25,Travel,2950,Payment for travel
+2025-09-06,EMIs,1089,Payment for emis
+2025-09-12,Merchants,821,Payment for merchants
+2025-09-28,Online Shopping,4598,Payment for online shopping
+2025-09-11,Medicine,2601,Payment for medicine
+2025-10-09,Entertainment,2867,Payment for entertainment
+2025-10-01,Travel,4100,Payment for travel
+2025-10-13,Online Shopping,1803,Payment for online shopping
+2025-10-19,EMIs,3765,Payment for emis
+2025-10-09,Medicine,3525,Payment for medicine
+2025-10-17,Bills,627,Payment for bills
+2025-10-18,Medicine,682,Payment for medicine
+2025-10-15,Merchants,4775,Payment for merchants
+2025-10-01,Merchants,1310,Payment for merchants
+2025-10-30,Merchants,3971,Payment for merchants
+2025-10-05,Online Shopping,2814,Payment for online shopping
+2025-10-10,EMIs,1118,Payment for emis
+2025-10-22,Online Shopping,3682,Payment for online shopping
+2025-10-25,Merchants,3569,Payment for merchants
+2025-10-19,Bills,2464,Payment for bills
+2025-10-11,Travel,2725,Payment for travel
+2025-10-05,Travel,4190,Payment for travel
+2025-10-02,Bills,584,Payment for bills
+2025-10-14,Bills,927,Payment for bills
+2025-10-05,Bills,2498,Payment for bills
+2025-10-07,Bills,1872,Payment for bills
+2025-10-30,Online Shopping,2300,Payment for online shopping
+2025-10-10,Merchants,2548,Payment for merchants
+2025-10-07,Bills,1933,Payment for bills
+2025-10-30,EMIs,227,Payment for emis
+2025-10-29,EMIs,1548,Payment for emis
+2025-10-15,Medicine,2930,Payment for medicine
+2025-10-07,EMIs,2864,Payment for emis
+2025-10-29,Bills,1548,Payment for bills
+2025-10-23,EMIs,3760,Payment for emis
+2025-10-16,Medicine,4949,Payment for medicine
+2025-10-20,Online Shopping,633,Payment for online shopping
+2025-10-31,EMIs,1068,Payment for emis
+2025-10-25,Bills,2590,Payment for bills
+2025-10-09,Medicine,447,Payment for medicine
+2025-10-14,Travel,746,Payment for travel
+2025-10-14,Entertainment,939,Payment for entertainment
+2025-10-02,Entertainment,4109,Payment for entertainment
+2025-10-24,Bills,3734,Payment for bills
+2025-10-17,Merchants,3870,Payment for merchants
+2025-10-25,Entertainment,2705,Payment for entertainment
+2025-10-21,Bills,2191,Payment for bills
+2025-10-26,Merchants,4193,Payment for merchants
+2025-10-16,Online Shopping,3274,Payment for online shopping
+2025-10-06,Travel,2745,Payment for travel
+2025-10-02,Bills,2534,Payment for bills
+2025-10-05,Medicine,3804,Payment for medicine
+2025-10-22,Medicine,2540,Payment for medicine
+2025-10-04,Bills,4970,Payment for bills
+2025-10-01,Entertainment,1799,Payment for entertainment
+2025-10-14,Entertainment,4408,Payment for entertainment
+2025-10-07,Merchants,1698,Payment for merchants
+2025-10-30,Merchants,2742,Payment for merchants
+2025-10-06,Bills,2185,Payment for bills
+2025-10-03,Travel,844,Payment for travel
+2025-10-16,Online Shopping,325,Payment for online shopping
+2025-10-06,Merchants,4475,Payment for merchants
+2025-10-07,Medicine,524,Payment for medicine
+2025-10-27,Travel,3537,Payment for travel
+2025-10-12,Travel,2829,Payment for travel
+2025-10-26,Merchants,2080,Payment for merchants
+2025-10-26,Bills,1625,Payment for bills
+2025-10-18,Bills,1514,Payment for bills
+2025-10-01,Merchants,1150,Payment for merchants
+2025-10-09,Travel,3501,Payment for travel
+2025-10-12,Travel,4695,Payment for travel
+2025-10-02,Bills,2259,Payment for bills
+2025-10-13,EMIs,941,Payment for emis
+2025-10-01,Entertainment,4489,Payment for entertainment
+2025-10-11,Bills,3438,Payment for bills
+2025-10-19,EMIs,4894,Payment for emis
+2025-10-02,Medicine,774,Payment for medicine
+2025-10-23,EMIs,4317,Payment for emis
+2025-10-02,Online Shopping,3975,Payment for online shopping
+2025-10-09,Travel,538,Payment for travel
+2025-10-21,EMIs,1356,Payment for emis
+2025-10-16,EMIs,2754,Payment for emis
+2025-10-23,EMIs,4608,Payment for emis
+2025-10-30,EMIs,558,Payment for emis
+2025-10-07,EMIs,1382,Payment for emis
+2025-10-06,Bills,3482,Payment for bills
+2025-10-24,Travel,1117,Payment for travel
+2025-10-27,Entertainment,3149,Payment for entertainment
+2025-10-16,Bills,1387,Payment for bills
+2025-10-29,Online Shopping,527,Payment for online shopping
+2025-10-11,Entertainment,795,Payment for entertainment
+2025-10-30,Entertainment,4976,Payment for entertainment
+2025-10-18,Entertainment,2619,Payment for entertainment
+2025-10-03,Travel,4313,Payment for travel
+2025-10-28,EMIs,558,Payment for emis
+2025-10-21,Bills,4379,Payment for bills
+2025-10-21,Medicine,3317,Payment for medicine
+2025-10-22,Merchants,312,Payment for merchants
+2025-10-26,Online Shopping,4098,Payment for online shopping
+2025-10-18,Medicine,2826,Payment for medicine
+2025-10-09,Entertainment,4384,Payment for entertainment
+2025-10-28,Merchants,573,Payment for merchants
+2025-10-24,Entertainment,3640,Payment for entertainment
+2025-10-10,EMIs,4721,Payment for emis
+2025-10-07,Medicine,4436,Payment for medicine
+2025-10-17,Entertainment,777,Payment for entertainment
+2025-10-22,Medicine,2113,Payment for medicine
+2025-10-29,Bills,3764,Payment for bills
+2025-10-05,Online Shopping,1247,Payment for online shopping
+2025-10-22,Bills,1035,Payment for bills
+2025-10-28,EMIs,582,Payment for emis
+2025-10-15,Travel,3258,Payment for travel
+2025-10-04,Travel,3059,Payment for travel
+2025-10-30,Travel,4308,Payment for travel
+2025-10-19,EMIs,4887,Payment for emis
+2025-10-13,Merchants,3963,Payment for merchants
+2025-10-17,Online Shopping,4077,Payment for online shopping
+2025-10-13,Travel,676,Payment for travel
+2025-10-29,Travel,3201,Payment for travel
+2025-10-24,Bills,3240,Payment for bills
+2025-10-17,Merchants,2799,Payment for merchants
+2025-10-15,Travel,4421,Payment for travel
+2025-10-20,Medicine,3670,Payment for medicine
+2025-10-22,Medicine,2617,Payment for medicine
+2025-10-22,Merchants,4028,Payment for merchants
+2025-11-13,Travel,2996,Payment for travel
+2025-11-18,Entertainment,662,Payment for entertainment
+2025-11-22,Merchants,2213,Payment for merchants
+2025-11-22,Medicine,739,Payment for medicine
+2025-11-30,EMIs,4562,Payment for emis
+2025-11-16,Medicine,4608,Payment for medicine
+2025-11-08,Merchants,182,Payment for merchants
+2025-11-28,Merchants,507,Payment for merchants
+2025-11-08,Travel,707,Payment for travel
+2025-11-16,Medicine,1343,Payment for medicine
+2025-11-18,Online Shopping,3006,Payment for online shopping
+2025-11-18,Entertainment,295,Payment for entertainment
+2025-11-30,Travel,4137,Payment for travel
+2025-11-22,Entertainment,2518,Payment for entertainment
+2025-11-01,Travel,3404,Payment for travel
+2025-11-16,Entertainment,1969,Payment for entertainment
+2025-11-04,EMIs,3413,Payment for emis
+2025-11-25,EMIs,3001,Payment for emis
+2025-11-04,Travel,4434,Payment for travel
+2025-11-20,Merchants,1090,Payment for merchants
+2025-11-10,EMIs,3342,Payment for emis
+2025-11-15,Medicine,1398,Payment for medicine
+2025-11-28,Travel,810,Payment for travel
+2025-11-29,EMIs,2439,Payment for emis
+2025-11-07,Bills,3967,Payment for bills
+2025-11-06,Merchants,4850,Payment for merchants
+2025-11-23,EMIs,2745,Payment for emis
+2025-11-13,Merchants,1967,Payment for merchants
+2025-11-08,Entertainment,1916,Payment for entertainment
+2025-11-03,Travel,3229,Payment for travel
+2025-11-13,Entertainment,4904,Payment for entertainment
+2025-11-08,EMIs,1042,Payment for emis
+2025-11-21,EMIs,118,Payment for emis
+2025-11-16,EMIs,4223,Payment for emis
+2025-11-25,Entertainment,4337,Payment for entertainment
+2025-11-22,Entertainment,212,Payment for entertainment
+2025-11-26,Medicine,1938,Payment for medicine
+2025-11-07,Entertainment,3421,Payment for entertainment
+2025-11-22,Merchants,3479,Payment for merchants
+2025-11-02,Merchants,849,Payment for merchants
+2025-11-13,Travel,2670,Payment for travel
+2025-11-01,Merchants,2812,Payment for merchants
+2025-11-26,Online Shopping,3146,Payment for online shopping
+2025-11-14,Merchants,2890,Payment for merchants
+2025-11-11,Medicine,957,Payment for medicine
+2025-11-05,Medicine,3582,Payment for medicine
+2025-11-05,EMIs,298,Payment for emis
+2025-11-29,EMIs,1940,Payment for emis
+2025-11-17,Bills,3397,Payment for bills
+2025-11-29,Merchants,791,Payment for merchants
+2025-11-30,Bills,3824,Payment for bills
+2025-11-30,Bills,4968,Payment for bills
+2025-11-27,Bills,4137,Payment for bills
+2025-11-08,Bills,851,Payment for bills
+2025-11-16,Entertainment,1421,Payment for entertainment
+2025-11-04,Entertainment,4219,Payment for entertainment
+2025-11-27,Merchants,788,Payment for merchants
+2025-11-01,EMIs,431,Payment for emis
+2025-11-15,Travel,1182,Payment for travel
+2025-11-03,Medicine,1239,Payment for medicine
+2025-11-27,Travel,666,Payment for travel
+2025-11-22,EMIs,4104,Payment for emis
+2025-11-16,EMIs,2088,Payment for emis
+2025-11-09,Online Shopping,1561,Payment for online shopping
+2025-11-20,Online Shopping,2248,Payment for online shopping
+2025-11-07,Medicine,2905,Payment for medicine
+2025-11-02,Travel,1579,Payment for travel
+2025-11-12,Entertainment,3266,Payment for entertainment
+2025-11-22,Medicine,4619,Payment for medicine
+2025-11-22,Entertainment,3091,Payment for entertainment
+2025-11-05,Entertainment,2358,Payment for entertainment
+2025-11-27,EMIs,553,Payment for emis
+2025-11-26,Bills,2170,Payment for bills
+2025-11-23,Medicine,3828,Payment for medicine
+2025-11-30,Entertainment,1504,Payment for entertainment
+2025-11-23,Merchants,2683,Payment for merchants
+2025-11-19,Entertainment,107,Payment for entertainment
+2025-11-03,Travel,1048,Payment for travel
+2025-11-09,Entertainment,2070,Payment for entertainment
+2025-11-06,Medicine,2241,Payment for medicine
+2025-11-06,Bills,4262,Payment for bills
+2025-11-01,Entertainment,686,Payment for entertainment
+2025-11-21,Travel,2625,Payment for travel
+2025-11-14,Online Shopping,4794,Payment for online shopping
+2025-11-04,Travel,3412,Payment for travel
+2025-11-27,EMIs,1569,Payment for emis
+2025-11-22,Medicine,358,Payment for medicine
+2025-11-04,Travel,4351,Payment for travel
+2025-11-09,Entertainment,2385,Payment for entertainment
+2025-11-23,Entertainment,3896,Payment for entertainment
+2025-11-05,Online Shopping,2452,Payment for online shopping
+2025-11-12,Travel,4102,Payment for travel
+2025-11-09,Online Shopping,962,Payment for online shopping
+2025-11-07,Entertainment,2052,Payment for entertainment
+2025-11-14,Online Shopping,1435,Payment for online shopping
+2025-11-06,Bills,2111,Payment for bills
+2025-11-05,Bills,1994,Payment for bills
+2025-11-16,Entertainment,2088,Payment for entertainment
+2025-11-15,EMIs,3065,Payment for emis
+2025-11-30,Entertainment,723,Payment for entertainment
+2025-11-21,Travel,1206,Payment for travel
+2025-11-14,Travel,4264,Payment for travel
+2025-11-26,Medicine,3094,Payment for medicine
+2025-11-28,EMIs,4757,Payment for emis
+2025-11-19,Travel,3894,Payment for travel
+2025-11-06,Medicine,957,Payment for medicine
+2025-11-23,Merchants,3587,Payment for merchants
+2025-11-01,EMIs,2797,Payment for emis
+2025-11-09,Online Shopping,1839,Payment for online shopping
+2025-11-23,EMIs,2305,Payment for emis
+2025-11-15,EMIs,4573,Payment for emis
+2025-11-21,Travel,4300,Payment for travel
+2025-11-09,Bills,4019,Payment for bills
+2025-11-08,Travel,1380,Payment for travel
+2025-11-17,Merchants,3841,Payment for merchants
+2025-11-25,Online Shopping,3020,Payment for online shopping
+2025-11-01,EMIs,4468,Payment for emis
+2025-11-23,Entertainment,1273,Payment for entertainment
+2025-11-23,Travel,821,Payment for travel
+2025-11-04,Merchants,190,Payment for merchants
+2025-12-20,EMIs,3047,Payment for emis
+2025-12-23,Merchants,2560,Payment for merchants
+2025-12-13,Bills,1733,Payment for bills
+2025-12-29,Travel,1859,Payment for travel
+2025-12-31,Bills,195,Payment for bills
+2025-12-22,Online Shopping,3339,Payment for online shopping
+2025-12-07,Travel,3867,Payment for travel
+2025-12-17,Travel,4960,Payment for travel
+2025-12-21,Travel,555,Payment for travel
+2025-12-07,Bills,3430,Payment for bills
+2025-12-10,Online Shopping,2694,Payment for online shopping
+2025-12-06,Online Shopping,2934,Payment for online shopping
+2025-12-28,Merchants,4497,Payment for merchants
+2025-12-24,Travel,2985,Payment for travel
+2025-12-24,Bills,2177,Payment for bills
+2025-12-26,EMIs,1390,Payment for emis
+2025-12-21,Bills,738,Payment for bills
+2025-12-29,Entertainment,4144,Payment for entertainment
+2025-12-12,EMIs,1110,Payment for emis
+2025-12-20,Medicine,523,Payment for medicine
+2025-12-25,Merchants,3127,Payment for merchants
+2025-12-17,Online Shopping,3837,Payment for online shopping
+2025-12-27,Online Shopping,1697,Payment for online shopping
+2025-12-26,Medicine,4326,Payment for medicine
+2025-12-26,Travel,1564,Payment for travel
+2025-12-24,Travel,1436,Payment for travel
+2025-12-07,Bills,225,Payment for bills
+2025-12-18,Merchants,3414,Payment for merchants
+2025-12-24,Online Shopping,2114,Payment for online shopping
+2025-12-29,Travel,3740,Payment for travel
+2025-12-21,EMIs,1156,Payment for emis
+2025-12-03,Entertainment,1373,Payment for entertainment
+2025-12-30,Online Shopping,1957,Payment for online shopping
+2025-12-02,Merchants,3993,Payment for merchants
+2025-12-21,Merchants,411,Payment for merchants
+2025-12-13,EMIs,2795,Payment for emis
+2025-12-07,Merchants,4596,Payment for merchants
+2025-12-10,Travel,662,Payment for travel
+2025-12-13,Bills,3113,Payment for bills
+2025-12-29,Online Shopping,4387,Payment for online shopping
+2025-12-07,EMIs,695,Payment for emis
+2025-12-14,Entertainment,4564,Payment for entertainment
+2025-12-08,Online Shopping,1774,Payment for online shopping
+2025-12-25,Entertainment,2235,Payment for entertainment
+2025-12-12,Bills,4282,Payment for bills
+2025-12-16,EMIs,449,Payment for emis
+2025-12-26,Merchants,688,Payment for merchants
+2025-12-11,Medicine,3114,Payment for medicine
+2025-12-20,Bills,337,Payment for bills
+2025-12-14,Medicine,1762,Payment for medicine
+2025-12-10,Bills,4861,Payment for bills
+2025-12-16,EMIs,595,Payment for emis
+2025-12-13,Bills,4381,Payment for bills
+2025-12-31,Bills,2056,Payment for bills
+2025-12-30,EMIs,300,Payment for emis
+2025-12-02,Medicine,2840,Payment for medicine
+2025-12-25,Bills,1285,Payment for bills
+2025-12-26,Bills,2525,Payment for bills
+2025-12-17,Entertainment,1903,Payment for entertainment
+2025-12-11,EMIs,3795,Payment for emis
+2025-12-09,Medicine,1485,Payment for medicine
+2025-12-22,Online Shopping,1451,Payment for online shopping
+2025-12-26,Travel,2273,Payment for travel
+2025-12-18,Medicine,2479,Payment for medicine
+2025-12-29,Online Shopping,2654,Payment for online shopping
+2025-12-14,Bills,3873,Payment for bills
+2025-12-18,Travel,3599,Payment for travel
+2025-12-02,Entertainment,3067,Payment for entertainment
+2025-12-23,Online Shopping,2056,Payment for online shopping
+2025-12-15,Merchants,1182,Payment for merchants
+2025-12-19,Medicine,4051,Payment for medicine
+2025-12-09,Travel,3651,Payment for travel
+2025-12-06,Online Shopping,1573,Payment for online shopping
+2025-12-15,EMIs,3662,Payment for emis
+2025-12-19,Medicine,4807,Payment for medicine
+2025-12-24,Travel,3124,Payment for travel
+2025-12-23,Entertainment,870,Payment for entertainment
+2025-12-08,Medicine,554,Payment for medicine
+2025-12-03,Travel,500,Payment for travel
+2025-12-25,Medicine,501,Payment for medicine
+2025-12-08,Online Shopping,4064,Payment for online shopping
+2025-12-16,Medicine,345,Payment for medicine
+2025-12-11,Travel,1700,Payment for travel
+2025-12-22,Travel,4526,Payment for travel
+2025-12-11,Entertainment,665,Payment for entertainment
+2025-12-20,Merchants,3848,Payment for merchants
+2025-12-04,Merchants,4814,Payment for merchants
+2025-12-31,Travel,3507,Payment for travel
+2025-12-20,Merchants,4874,Payment for merchants
+2025-12-26,Medicine,2583,Payment for medicine
+2025-12-27,Bills,3764,Payment for bills
+2025-12-29,Entertainment,1775,Payment for entertainment
+2025-12-05,Travel,1142,Payment for travel
+2025-12-25,Entertainment,1897,Payment for entertainment
+2025-12-31,EMIs,3359,Payment for emis
+2025-12-23,Medicine,4873,Payment for medicine
+2025-12-07,Travel,4819,Payment for travel
+2025-12-23,Medicine,725,Payment for medicine
+2025-12-24,Travel,362,Payment for travel
+2025-12-11,Entertainment,3320,Payment for entertainment
+2025-12-02,Medicine,973,Payment for medicine
+2025-12-07,Medicine,4084,Payment for medicine
+2025-12-02,EMIs,857,Payment for emis
+2025-12-26,Online Shopping,3898,Payment for online shopping
+2025-12-15,EMIs,676,Payment for emis
+2025-12-25,Online Shopping,1121,Payment for online shopping
+2025-12-19,Entertainment,3422,Payment for entertainment
+2025-12-06,EMIs,4006,Payment for emis
+2025-12-07,Medicine,2945,Payment for medicine
+2025-12-27,Online Shopping,1886,Payment for online shopping
+2025-12-17,Online Shopping,1426,Payment for online shopping
+2025-12-24,Travel,2651,Payment for travel
+2025-12-04,Bills,1741,Payment for bills
+2025-12-29,EMIs,905,Payment for emis
+2025-12-03,Travel,4596,Payment for travel
+2025-12-10,Entertainment,4093,Payment for entertainment
+2025-12-03,Travel,4301,Payment for travel
+2025-12-02,Travel,3798,Payment for travel
+2025-12-28,Online Shopping,1296,Payment for online shopping
+2025-12-01,EMIs,3217,Payment for emis
